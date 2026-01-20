@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin Dashboard - MedCare Clinic</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles3.css" />
+    <style></style>
+  </head>
+
+  <body>
+    <!-- Sidebar -->
+    <div class="sidebar">
+      <h4 class="text-center">MedCare Clinic</h4>
+      <hr class="bg-white" />
+      <a href="#" class="active">Dashboard</a>
+      <a href="#">Patients</a>
+      <a href="#">Appointments</a>
+      <a href="#">Reports</a>
+      <a href="#">Settings</a>
+    </div>
+
+    <!-- Main Content -->
+    <div class="content">
+      <h1 class="text-center">Admin Dashboard</h1>
+
+      <!-- Dashboard Cards -->
+      <div class="row">
+        <!-- Total Patients Card -->
+        <div class="col-md-4 col-sm-12">
+          <div class="card">
+            <div class="card-header">Total Patients</div>
+            <div class="card-body">
+              <h2 class="text-primary">1,245</h2>
+              <p>Registered patients in the system</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Appointments Card -->
+        <div class="col-md-4 col-sm-12">
+          <div class="card">
+            <div class="card-header">Appointments</div>
+            <div class="card-body">
+              <h2 class="text-warning">320</h2>
+              <p>Upcoming appointments this month</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Pending Requests Card -->
+        <div class="col-md-4 col-sm-12">
+          <div class="card">
+            <div class="card-header">Pending Requests</div>
+            <div class="card-body">
+              <h2 class="text-danger">25</h2>
+              <p>Requests waiting for approval</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Recent Activities -->
+      <div class="card">
+        <div class="card-header bg-primary text-white">
+          <h5 class="m-0">Recent Activities</h5>
+        </div>
+        <div class="card-body">
+          <ul class="list-group list-group-flush">
+            <!-- Activity 1 -->
+            <li
+              class="list-group-item d-flex justify-content-between align-items-center"
+            >
+              <div class="d-flex align-items-center gap-3">
+                <span class="fw-bold">Sohail</span>
+                <span class="bg-info text-black fw-bold rounded-pill py-1 px-3"
+                  >Request Pending</span
+                >
+              </div>
+              <span class="text-muted">Just now</span>
+            </li>
+
+            <!-- Activity 2 -->
+            <li
+              class="list-group-item d-flex justify-content-between align-items-center"
+            >
+              <div class="d-flex align-items-center gap-3">
+                <span class="fw-bold">Sheheryar</span>
+                <span
+                  class="bg-warning text-black fw-bold rounded-pill py-1 px-3"
+                  >Appointment Scheduled</span
+                >
+              </div>
+              <span class="text-muted">5 mins ago</span>
+            </li>
+
+            <!-- Activity 3 -->
+            <li
+              class="list-group-item d-flex justify-content-between align-items-center"
+            >
+              <div class="d-flex align-items-center gap-3">
+                <span class="fw-bold">Ammar</span>
+                <span
+                  class="bg-danger text-black fw-bold rounded-pill py-1 px-3"
+                  >Request Approved</span
+                >
+              </div>
+              <span class="text-muted">10 mins ago</span>
+            </li>
+
+            <!-- Activity 4 -->
+            <li
+              class="list-group-item d-flex justify-content-between align-items-start"
+            >
+              <div class="d-flex align-items-center gap-3">
+                <span class="fw-bold">Aftab</span>
+                <span
+                  class="bg-primary text-black fw-bold rounded-pill py-1 px-3"
+                  >Request waiting</span
+                >
+              </div>
+              <span class="text-muted">30 mins ago</span>
+            </li>
+
+            <!-- Activity 5 -->
+            <li
+              class="list-group-item d-flex justify-content-between align-items-center"
+            >
+              <div class="d-flex align-items-center gap-3">
+                <span class="fw-bold">Asad</span>
+                <span
+                  class="bg-success text-black fw-bold rounded-pill py-1 px-3"
+                  >Already Checked</span
+                >
+              </div>
+              <span class="text-muted">1 hour ago</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+      <p>&copy; 2026 MedCare Clinic. All Rights Reserved.</p>
+    </div>
+
+    <!-- Bootstrap JS and Popper.js (for certain components) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.min.js"></script>
+  </body>
+</html>
